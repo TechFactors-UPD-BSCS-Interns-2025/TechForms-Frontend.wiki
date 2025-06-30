@@ -8,7 +8,7 @@
 ### Things to routinely do
 
 - Fetch Changes From Remote Repo
-  - In VS Code, the setting `git.autofetch` enables automatic routine fetch ([Source](https://stackoverflow.com/questions/46600136/how-to-do-a-git-fetch-in-vscode#comment84047682_46710423)) 
+  - In VS Code automation, you may use the setting `git.autofetch` to enable automatic routine fetch ([Source](https://stackoverflow.com/questions/46600136/how-to-do-a-git-fetch-in-vscode#comment84047682_46710423)) 
 - Merge Changes From Remote Main (To ensure your code still works)
   - `$ git switch main`
   - `$ git pull`
