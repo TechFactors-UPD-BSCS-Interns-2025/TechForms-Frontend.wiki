@@ -22,13 +22,13 @@
 1. Merge Changes From Remote Main as outlined above
 2. Ensure you're now on your local branch
 3. `$ git push`
-  - Translation: Push your local changes to your connected remote branch
+    - Translation: Push your local changes to your connected remote branch
 4. Go to our [remote Github repo](github.com/Elle-121/TechForms) and create a Pull Request
 5. Name the pull request along the lines of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
-  - Though feel free to go against the grain.
-  - Just try to be descriptive in the Title what the big picture changes you are making. Ideally your individual commits will tell the story of your changes.
-    - No need to go all out in the description field box.
-  - Personal note: I think the above guide is better for these PR merges but not for individual local commits.
+    - Though feel free to go against the grain.
+    - Just try to be descriptive in the Title what the big picture changes you are making. Ideally your individual commits will tell the story of your changes.
+      - No need to go all out in the description field box.
+    - Personal note: I think the above guide is better for these PR merges but not for individual local commits.
 6. Request Code Review from others
 
 
