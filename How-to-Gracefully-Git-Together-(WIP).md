@@ -37,6 +37,8 @@
 - Push
 - Merge
 - PR
+- Pull
+  - You may want to look into `git pull --all`
 - Remote/Origin
 - Local
 - Branch
